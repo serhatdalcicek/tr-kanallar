@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 group-title="Ulusal",TRT 1
+https://tv-trt1.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 group-title="Ulusal",Kanal D
+https://demiroren.daioncdn.net/kanald/kanald_720p.m3u8?&sid=8zi0892mu5li&app=da2109ea-5dfe-4107-89ab-23593336ed61&ce=3
+#EXTINF:-1 group-title="Ulusal",Show TV
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_720p.m3u8
+#EXTINF:-1 group-title="Ulusal",Star TV
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
+#EXTINF:-1 group-title="Ulusal",ATV
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_720p.m3u8
+#EXTINF:-1 group-title="Ulusal",İlke TV
+https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
+#EXTINF:-1 group-title="Ulusal",NTV
+https://dogus.daioncdn.net/ntv/ntv_720p.m3u8?&sid=8zi08hg3hr5w&app=c68bddbe-3dbf-49f7-892a-93de5ae37f1f&ce=2
+#EXTINF:-1 group-title="Ulusal",Habertürk
+https://tv.ensonhaber.com/haberturk/haberturk_720p.m3u8
+#EXTINF:-1 group-title="Ulusal",NOW TV
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
+#EXTINF:-1 group-title="Ulusal",TV8
+https://tv8.daioncdn.net/tv8/tv8_720p.m3u8?&sid=8zi09xqbsciy&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
